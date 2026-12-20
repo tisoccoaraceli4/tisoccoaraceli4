@@ -54,6 +54,34 @@ Me caracterizo por ser una persona responsable, comprometida, organizada y con u
 
 ## 🚀 Proyecto destacado
 
+
+### Reservas Deportivas
+
+Aplicación móvil Full Stack desarrollada para la gestión integral de espacios deportivos, turnos y reservas, que permite conectar jugadores, encargados y administradores mediante una plataforma digital, contemplando funcionalidades y permisos específicos para cada rol.
+
+**El sistema permite:**
+
+- 🔐 Registrar usuarios, iniciar sesión y gestionar el acceso según roles y permisos.
+- 🔑 Restablecer contraseñas mediante correo electrónico.
+- 👆 Activar la autenticación biométrica, bloquear y desbloquear la sesión.
+- 👥 Administrar usuarios y sus estados.
+- 🏟️ Crear, modificar y gestionar espacios deportivos.
+- 📸 Incorporar fotografías y videos de las instalaciones.
+- 📍 Localizar espacios deportivos mediante geolocalización GPS y mapas interactivos.
+- 📅 Consultar la disponibilidad de fechas y horarios.
+- 📝 Crear, consultar, cancelar y reprogramar reservas deportivas.
+- 🚫 Gestionar bloqueos de horarios y administrar reservas fijas y recurrentes.
+- ⭐ Marcar espacios deportivos como favoritos.
+- 🔔 Recibir notificaciones locales y push remotas sobre recordatorios, suspensiones, reprogramaciones y turnos disponibles.
+- 📲 Generar y escanear códigos QR para registrar la asistencia de los jugadores.
+- 📋 Generar, consultar, gestionar y responder reportes.
+- 🎨 Personalizar la apariencia de la aplicación mediante tema claro y oscuro.
+
+**Tecnologías utilizadas:** React Native · Expo · Expo Router · TypeScript · Axios · API REST · NestJS · Node.js · TypeORM · PostgreSQL · Firebase Cloud Messaging · Google Maps · Docker · EAS Build
+
+---
+
+
 ### Sistema de Gestión de Proyectos
 
 Aplicación web desarrollada para la gestión integral de proyectos, clientes, tareas y metas intermedias.
