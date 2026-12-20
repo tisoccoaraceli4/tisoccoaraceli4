@@ -18,37 +18,68 @@ Me caracterizo por ser una persona responsable, comprometida, organizada y con u
 
 ---
 
+
 ## 🛠️ Tecnologías y herramientas
 
-### Frontend
+### Frontend Web
+
 - Angular
 - TypeScript
+- JavaScript
 - HTML
 - SCSS
 - PrimeNG
 - RxJS
 
+### Frontend Mobile
+
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+
 ### Backend
+
 - Node.js
 - NestJS
 - TypeScript
 - JavaScript
 - Express
+- API REST
 - JWT
 - Nodemailer
 - express-validator
 
 ### Base de datos
+
 - PostgreSQL
 - MySQL
+- SQLite
 - TypeORM
 
-### Herramientas y tecnologías
+### Integración de servicios y funcionalidades móviles
+
+- Axios
+- Firebase Cloud Messaging (FCM)
+- Expo Push Service
+- Google Maps
+- Geolocalización GPS
+- Autenticación biométrica
+- Generación y escaneo de códigos QR
+- Notificaciones locales y push
+- Almacenamiento seguro y persistencia local
+- Gestión de archivos multimedia
+
+### Infraestructura y herramientas de desarrollo
+
 - Git
 - GitHub
 - Visual Studio Code
+- Android Studio
+- Docker
 - Nginx
 - Swagger
+- EAS Build
 
 ---
 
