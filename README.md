@@ -1,20 +1,24 @@
 # ¡Hola! Mi nombre es Araceli Tisocco 👋
 
-### Marketing Professional | Full Stack Web Developer | Web Applications | E-commerce | Digital Solutions
+
+### Marketing Professional | Full Stack Web & Mobile Developer | Web & Mobile Applications | E-commerce | Digital Solutions
+
 
 ![Araceli Tisocco - GitHub Banner](./araceli_github_banner.png)
 
 ---
 
+
 ## 💼 Sobre mí
 
-Soy profesional en Marketing y Desarrolladora Web Full Stack, con formación universitaria y una visión integral para el desarrollo de soluciones digitales orientadas a resultados.
+Soy profesional en Marketing y Desarrolladora Full Stack Web y Mobile, con formación universitaria y una visión integral para el desarrollo de soluciones digitales orientadas a resultados.
 
-Cuento con experiencia en el desarrollo de aplicaciones web tanto del lado del frontend como del backend, creando experiencias funcionales, modernas y centradas en el usuario. Además, desarrollo páginas web y tiendas online, integrando estrategia, diseño y tecnología para potenciar la presencia digital de marcas, emprendimientos y negocios.
+Cuento con experiencia en el desarrollo de aplicaciones web y móviles, tanto del lado del frontend como del backend, creando experiencias funcionales, modernas, seguras y centradas en el usuario. Además, desarrollo páginas web y tiendas online, integrando estrategia, diseño y tecnología para potenciar la presencia digital de marcas, emprendimientos y negocios.
 
 Mi perfil combina conocimientos técnicos con una visión estratégica del marketing, permitiéndome comprender no solo cómo construir una solución digital, sino también cómo alinearla con objetivos comerciales, posicionamiento y experiencia del usuario.
 
 Me caracterizo por ser una persona responsable, comprometida, organizada y con una visión holística del trabajo, enfocada en el aprendizaje continuo y la mejora constante.
+
 
 ---
 
@@ -158,10 +162,14 @@ El sistema permite:
 
 ---
 
+
 ## 💡 Áreas de interés
 
-- Desarrollo de aplicaciones web
-- Desarrollo Frontend y Backend
+- Desarrollo de aplicaciones web y móviles
+- Desarrollo Full Stack
+- Diseño, desarrollo e integración de APIs REST
+- Desarrollo de aplicaciones con funcionalidades nativas
+- Seguridad y autenticación de aplicaciones
 - E-commerce
 - Marketing Digital
 - Diseño y desarrollo de sitios web
